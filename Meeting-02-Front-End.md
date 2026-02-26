@@ -5,4 +5,4 @@
 
 **Decisions Made:** We decided to use standard HTML/CSS without external libraries to keep the codebase simple, readable, and strictly aligned with course materials. If anything, we could possibly introduce React as a new learning step and implement it into our front-end design.
 
-**Blockers/Resolutions:** Needed to determine how to handle deleting a user or a term. Resolved this by adding ON DELETE CASCADE to our SQL foreign keys so records are automatically cleaned up.
+**Blockers/Resolutions:** Initially had issues with making the modals overlay correctly. Using a fixed position and adjusting the z-index ensured these pop-ups covered the dashboard.
